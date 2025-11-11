@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>QR Code Generator </title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1> Qr code generator <h1>
+    <textarea id="qrInput" rows="6" cols="40" placeholder="Paste text here"></textarea>
+    <br>
+    <button onclick="generateQRCode()">Generate QR</button>
+    <button id="downloadBtn" style="display:none;">Download QR</button>
+<BR>
+    <div id="qrcode" style="margin-top:20px;"></div>
+    <script src="script.js"></script>
+
+
+</body>
+</html>
